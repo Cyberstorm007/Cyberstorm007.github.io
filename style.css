@@ -41,3 +41,8 @@ body:not(.index) h1{font-size:12.5vw}body:not(.index,.contact) .frame{min-height
 #replay{order:1;color:var(--sea)}
 @media(max-width:650px){footer{flex-wrap:wrap;gap:24px}#replay{width:100%;text-align:left}}
 @media(prefers-reduced-motion:reduce){#replay{display:none}}
+.row{flex-wrap:wrap}
+.resume{border-color:#62f3d0aa;background:#07191bd9;font-weight:600;width:fit-content;min-height:48px}
+.resume:hover{background:#123632}
+.contact .resume{margin-bottom:20px}
+@media(max-width:760px){.row{gap:14px 18px}.row .resume{padding:12px 18px;font-size:.92rem}.intro{padding-top:22px}}
